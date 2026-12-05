@@ -1,27 +1,29 @@
-# CPSC 4190 - Physical Modeling and Animation
+# CPSC 4190: Physical Modeling and Animation
 
-A collection of C++/OpenGL projects exploring physical modeling and simulation, developed for Clemson's CPSC 4190, Physical Modeling and Animation, during Spring 2026.
+Six C++/OpenGL simulation projects written for Clemson's CPSC 4190, Physical Modeling and Animation (Spring 2026).
 
-> Course projects, shared for reference. They aren't packaged to run on other machines, and I don't plan to support or maintain them.
+Course projects, shared for reference. They aren't packaged to run on other machines, and I don't plan to support or maintain them.
 
 ## Overview
 
-Rather than building on the provided course starter framework, I chose to develop my own engine and supporting infrastructure to better understand the underlying systems and graphics programming concepts.
+I wrote my own engine and supporting infrastructure for these projects instead of using the provided starter framework. The simulations run on a fixed-timestep loop and share the engine's rendering and input code.
 
-The projects explore several approaches to physical modeling and simulation, including particle systems, Smoothed Particle Hydrodynamics (SPH), cloth and soft-body simulation, rigid-body dynamics, and flocking.
-
-These projects were developed relatively early in my computer science coursework. Some implementations contain physical inaccuracies and are best considered learning experiments rather than validated physical models.
+I wrote these early in my CS coursework. Where a simulation is known to be inaccurate, the project's section below says so.
 
 ## Projects
 
-| Project | Description |
-|---|---|
-| **Particle Motion** | Basic particle motion and simulation. |
-| **SPH Dynamics** | Experimental implementation of Smoothed Particle Hydrodynamics. |
-| **Soft-Body Dynamics** | Experiments with deformable bodies. |
-| **Rigid-Body Dynamics** | Experiments with rigid-body motion and interactions. |
-| **Flocking** | Simulation of flocking behavior and emergent motion. |
-| **Rigid-Soft Body Coupling** | Extra-credit project exploring interactions between rigid and deformable bodies. |
+| Project | What it simulates | Method |
+|---|---|---|
+| Particle Motion | TODO: forces and collisions | TODO: integrator |
+| SPH Dynamics | Fluid as particles | TODO: kernel, pressure and viscosity model |
+| Soft-Body Dynamics | Deformable bodies | TODO: spring-mass, FEM, or other |
+| Rigid-Body Dynamics | Rigid bodies and their interactions | TODO: collision detection and response |
+| Flocking | Emergent group motion | TODO: rules (separation, alignment, cohesion, other) |
+| Rigid-Soft Body Coupling | Rigid and deformable bodies interacting (extra credit) | TODO: how the two are coupled |
+
+### Known limitations
+
+- TODO: one line per project on what is inaccurate or unfinished (for example "SPH is unstable at high particle counts")
 
 ## Screenshots
 
@@ -48,7 +50,3 @@ These projects were developed relatively early in my computer science coursework
 ### Rigid-Soft Body Coupling
 
 ![Rigid-Soft Body Coupling](Screenshots/RigidAndSoftBodyDynamics.png)
-
-## Implementation
-
-The projects use C++ and OpenGL, with individual implementations exploring different approaches to simulation, rendering, and numerical integration. Each project maintains its own source code and supporting infrastructure.
