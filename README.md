@@ -1,6 +1,6 @@
 # CPSC 4190 - Physical Modeling and Animation
 
-A collection of C++/OpenGL projects exploring physical modeling and simulation, developed for Clemson's CPSC 4190, Physical Modeling and Animation.
+A collection of C++/OpenGL projects exploring physical modeling and simulation, developed for Clemson's CPSC 4190, Physical Modeling and Animation, during Spring 2026.
 
 > Course projects, shared for reference. They aren't packaged to run on other machines, and I don't plan to support or maintain them.
 
